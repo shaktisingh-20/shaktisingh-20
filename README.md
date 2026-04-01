@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shakti Singh 👋
 
-<!--
-**shaktisingh-20/shaktisingh-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final year B.Tech student | Passionate about Frontend Development
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- HTML · CSS · JavaScript
+- Currently learning React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm doing
+- Practicing JavaScript daily
+- Building projects to strengthen my fundamentals
+- Looking for frontend developer roles & internships
+
+## 📫 Connect with me
+- LinkedIn: (paste your LinkedIn link here)
+- Email: (paste your email here)
