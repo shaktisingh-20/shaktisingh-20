@@ -12,5 +12,5 @@
 - Looking for frontend developer roles & internships
 
 ## 📫 Connect with me
-- LinkedIn: (paste your LinkedIn link here)
-- Email: (paste your email here)
+- LinkedIn: (https://www.linkedin.com/in/shaktisingh10/)
+- Email: (shakti33123singh@gmail.com)
